@@ -18,6 +18,13 @@ public class Main {
         est1.agregarTransporte(bici);
 
         Prestamo p1 = new Prestamo("PR1", u1, bici, est1, est1, new TarifaBicicleta());
-        p1.finalizar(30, new PagoEfectivo()); // 30 min de uso
+        p1.finalizar(30, new PagoEfectivo());
+
+        // 🔎 Mostrar la información del préstamo
+        System.out.println("Usuario: " + p1.getUsuario().getNombre());
+        System.out.println("Transporte: " + p1.getTransporte().getTipo() + " (ID: " + p1.getTransporte().getIdTransporte()+ ")");
+        System.out.println("Duración: " + p1.getDuracionMinutos() + " minutos");
+        System.out.println("Costo: $" + p1.getCosto());
     }
 }
+
