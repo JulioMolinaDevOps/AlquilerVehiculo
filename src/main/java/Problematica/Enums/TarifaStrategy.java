@@ -1,0 +1,1 @@
+package Problematica.Enums;public interface TarifaStrategy {    double calcular(TipoTransporte tipo, int minutos);}

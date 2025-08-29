@@ -1,0 +1,1 @@
+package Problematica.TarifasVehiculos;import Problematica.Enums.TarifaStrategy;import Problematica.Enums.TipoTransporte;public class TarifaPatineta implements TarifaStrategy {    public double calcular(TipoTransporte tipo, int minutos) {        return minutos * 0.8;    }}

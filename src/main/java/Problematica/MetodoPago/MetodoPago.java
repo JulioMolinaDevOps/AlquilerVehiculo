@@ -1,0 +1,1 @@
+package Problematica.MetodoPago;public interface MetodoPago {    boolean pagar(double monto);    String metodo();}

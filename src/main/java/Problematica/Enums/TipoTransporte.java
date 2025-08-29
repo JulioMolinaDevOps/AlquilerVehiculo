@@ -1,0 +1,1 @@
+package Problematica.Enums;public enum TipoTransporte {    BICICLETA, PATINETA, SCOOTER, VEHICULO_ELECTRICO}

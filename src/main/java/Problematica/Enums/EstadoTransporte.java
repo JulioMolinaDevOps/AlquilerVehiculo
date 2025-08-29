@@ -1,0 +1,1 @@
+package Problematica.Enums;public enum EstadoTransporte {    DISPONIBLE, EN_USO, MANTENIMIENTO}

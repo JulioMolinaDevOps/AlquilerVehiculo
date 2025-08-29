@@ -1,0 +1,1 @@
+package Problematica.Vehiculos;import Problematica.Enums.TipoTransporte;import Problematica.Transporte.Transporte;public class Patineta extends Transporte {    private int autonomiaMin;    public Patineta(String id, int autonomiaMin) {        super(id, TipoTransporte.PATINETA);        this.autonomiaMin = autonomiaMin;    }}

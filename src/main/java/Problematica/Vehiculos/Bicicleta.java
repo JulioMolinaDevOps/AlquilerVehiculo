@@ -1,0 +1,1 @@
+package Problematica.Vehiculos;import Problematica.Enums.TipoTransporte;import Problematica.Transporte.Transporte;public class Bicicleta extends Transporte {    private boolean tieneCambios;    public Bicicleta(String id, boolean cambios) {        super(id, TipoTransporte.BICICLETA);        this.tieneCambios = cambios;    }}

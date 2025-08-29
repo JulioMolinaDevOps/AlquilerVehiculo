@@ -1,0 +1,1 @@
+package Problematica.MetodoPago;public class PagoEfectivo implements MetodoPago{    @Override    public boolean pagar(double monto) {        System.out.println("Pago en efectivo realizado: $" + monto);        return true;    }    @Override    public String metodo() {        return "Efectivo";    }}
